@@ -64,6 +64,22 @@ Doğruluk (accuracy), duyarlılık (sensitivity), özgüllük (specificity), has
 4. Beş katlı tabakalı çapraz doğrulama
 5. Bağımsız test kümesinde performans karşılaştırması
 
+## Final Çalışması: Model Doğrulama Yöntemlerinin Karşılaştırılması
+
+Yüksek lisans final çalışması (EEM731, Aralık 2026), RFE ile seçilen 10 özelliği sabit tutarak dört Hold-Out oranını, LOOCV'yi ve 10-katlı çapraz doğrulamayı karşılaştırır.
+
+| Doğrulama | Doğruluk aralığı | Bölmeye bağlı ss | Süre (sn) |
+|---|---:|---:|---:|
+| Hold-Out %80-%20 | 0,9561-0,9737 | 0,0143-0,0204 | 0,044 |
+| LOOCV | 0,9473-0,9772 | tek bölme | 35,06 |
+| 10-katlı ÇD | 0,9455-0,9701 | 0,0029-0,0043 | 0,498 |
+
+Bu ölçekteki veri setlerinde 10-katlı tabakalı çapraz doğrulama, güvenilirlik ve süre arasında en uygun dengeyi vermiştir.
+
+![Doğruluğun 100 bölmedeki dağılımı](final/figures/sekil_5_guvenilirlik.png)
+
+Dosyalar: [final makalesi](final/docs/EEM731_Final_Makalesi.pdf) · [notebook](final/notebooks/EEM731_Oruntu_Tanima_Final.ipynb) · [sonuç tabloları](final/tables/final_sonuclari.xlsx) · [veri](final/data/breast_cancer_wisconsin_diagnostic.csv) · [şekiller](final/figures)
+
 ## Araştırmacı
 
 **Muhammed Kılıç**  
